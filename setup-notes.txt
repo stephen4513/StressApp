@@ -1,0 +1,9 @@
+Need to do on Mac:
+1. Create new iOS App in Xcode
+2. Replace generated files with:
+   - EmotiBitStressApp.swift
+   - ContentView.swift
+   - BLEManager.swift
+3. Add Bluetooth permission to Info.plist
+4. Plug in real device name, service UUID, characteristic UUID
+5. Run on iPhone
